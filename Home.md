@@ -1,6 +1,7 @@
 Welcome to the ideas wiki!
 Utterly random and may not make sense at this point. Also, these ideas are not in any specific order. I am digging up stuff that I wrote up while reading/listening to articles, books and having conversations. Some of them may be old or even antiquated. I just want to list them here and regurgitate a bit. 
 
+1. Topics developers discuss in various cities (in India, in the USA, in Europe) using Twitter Trends code as a base - http://bit.ly/2Njk5yC
 1. Move from low levels of information to higher levels (for example from Tweets to trends) 1.TwitterAnalyzer 1.TweetTrends
 1. Slideshare search 
 1. Entrepreneur Book Club (1.ebc) may also be Startup Book Club (1.sbc)
