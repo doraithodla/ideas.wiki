@@ -1,6 +1,7 @@
 Welcome to the ideas wiki!
 Utterly random and may not make sense at this point. Also, these ideas are not in any specific order. I am digging up stuff that I wrote up while reading/listening to articles, books and having conversations. Some of them may be old or even antiquated. I just want to list them here and regurgitate a bit. 
 
+1. #idea cdc - conference data collector, conference analyzer, conference kb, conference chatbot
 1. Which Shakespeare character? Finds discussions about Shakespeare characters and identifies the most loved/hated/talked about ones (an ML project that includes sentiment analysis, text processing)
 1. A Tour of India - an immersive AR experience using free photos (Flickr?) and Wikipedia articles (on the places). An example would be Taj Mahal. 
 1. A more generic version of ToursOfIndia can be Tours of X. 
