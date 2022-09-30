@@ -24,26 +24,38 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. [[Tagline Generator]] - Given a product description, generate a tagline (a blend of auto summarization and other magic)
 1. [[Chapter Level Mind Maps]] - the Best way to remember and review a book later. 
 1. [[Book level Mind Maps]] (a follow-on idea from the previous one)
-1. Index cards app (must be already there) - simulates index cards on a phone/tablet/laptop
-1. Ad Trainer (a tool to test different searches and find out what ads show up). Test for ads on Google/Facebook. Use the results as training data and create an ad planner
-1. Website Analyzer (next iteration of what Hubspot's Website Grader does) - produces a report given a website
-1. Feature impact analyzer (very raw. Needs more thinking)
-1. Discover your learning style (a product that helps you find your learning style)
-1. Idioms and mental models (probably a digital product, i.e., a blog post)
-1. MakeitSmarter - A set of thought experiments on making things smarter
-1. Crop Map Creator (what crops are grown where? Must have lots of open data)
-1. Timeline clustering of news by topics by analyzing headlines (a 1.datascience project)
-1. Rain maps (temporal)
-1. OrgTracker - part of 1.infoassitants
-1. ProductTracker - part of 1.infoassistants
-1. Tech Tracker - part of 1.infoassistants
-1. FactBase - a database of facts (has been attempted before like opencyc and others)
-1. TWIL - This week I learned (can be a simple product that can track your learning, inspired by #TIL today I learned) and variations - TIL, TMIL (this month) etc. 
-1. TWIB - This week I Built (inspired by TWIL)
-1. Infusing Intelligence - this is not a product but an initiative to add elements of intelligence to various products. We can start with a few thought experiments on improving things from material objects to processes and practices.
-1. Address Extractor (using ML)
-1. Paul Graham article generator (a nice Markov style simple article generator. Training data - all of existing Paul Graham articles)
-1. Sample Startup Story Generator (get all the startup stories on the net and start generating stories)
+1. [[Index cards app]](must be already there) - simulates index cards on a phone/tablet/laptop
+1. [[Ad Trainer]] (a tool to test different searches and find out what ads show up). Test for ads on Google/Facebook. Use the results as training data and create an ad planner
+1. [[Website Analyzer]] (next iteration of what Hubspot's Website Grader does) - produces a report given a website
+1. [[Feature impact analyzer]] What features of your product increase usage? Why? 
+1. [[Product Road Map Generator]] - The product usage analyzer may lead to product road maps.
+1. [[learning style analyzer]] (a product that helps you find your learning style)
+1. [[Crop Map Creator]] (what crops are grown where? Must have lots of open data)
+1. [[Timeline clustering of news]] by topics by analyzing headlines (a datascience project)
+1. [[Rain maps (temporal)]]
+1. [[OrgTracker]] - #infoassitants
+1. [[ProductTracker]] #infoassistants
+1. [[Tech Tracker]] #infoassistants
+1. [[FactBase]] - a database of facts (has been attempted before like opencyc, openKG and more
+1. [[TWIB - This week I Built]] (inspired by TWIL)
+1. [[Infusing Intelligence]] - this is not a product but an initiative to add elements of intelligence to various products. We can start with a few thought experiments on improving things from material objects to processes and practices.
+1. [[Address Extractor]] (using ML)
+1. [[Sample Startup Story Generator]] (get all the startxisting Paul Graham articles)
+1. Sample Startup Story Generator (get all the startup stoup stories on the net and start generating stories)
+
+1. A broader class will be story generators espcially for the kids
+1. Mindmap creator - Create a mind map from an article by using NLU 
+1. InfoStrategies - a digital product (what kind of into strategies do people need - information about customers, market, competition, products, tools that give you a competitive edge)
+1. Personal Knowledge Base - a build a knowledge base of stuff you know (from the projects you have done)
+1. Home pollution measurement meter - somewhere I read that inside sometimes is more polluted than outside.
+1. learn2learn - techniques for learning better (#digitalproduct)
+1. No code ML apps - How to develop ML apps without writing any code. Many tools are out there to help. #digitalproduct
+1. ML for automobile maintenance
+1. Lead Scorer
+1. Ask an Expert - a tool to find and connect you with an expert (Quora does this well but most with questions and answers)
+1. A conversation analyzer - analysis of conversations on Twitter and FB
+1. Data Lab - a tool to explore data
+1. Listening Test  - Listening comprehension tool 
 1. A broader class will be story generators espcially for the kids
 1. Mindmap creator - Create a mind map from an article by using NLU 
 1. InfoStrategies - a digital product (what kind of into strategies do people need - information about customers, market, competition, products, tools that give you a competitive edge)
@@ -103,3 +115,7 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. Writing Days (allocate a few days for writing and do nothing else, even reading)
 not even reading)
 1. bookidea - [[A startup story]]
+1. Idioms and mental models (probably a digital product, i.e., a blog post)
+1. MakeitSmarter - A set of thought experiments on making things smarter1. MakeitSmarter - A set of thought experiments on making things smarter
+1. TWIL - This week I learned (can be a simple product that can track your learning, inspired by #TIL today I learned) and variations - TIL, TMIL (this month) etc. 
+1. Paul Graham . Paul Graham article generator (a nice Markov style simple article generator. Training data - all of existing Paul Graham articles
