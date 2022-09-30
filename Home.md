@@ -18,15 +18,12 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. Construct profile for both people we know and don't
 1. User profile analytics (common usage patterns among all users, clustering users based on attributes)
 1. Spot micro-opportunities (a micro opportunity is a way to find a problem, when solved can result in a service or product revenue)
-
 1. [[100products]] - an initiative to build 100 useful nano/micro/mini products. Inspired by 1.100daysofcode but different
 1. [[Target Market Info Finder]] - Find your target market. A user describes the market in a para or two, and we use that as a basis for the search. 
-1. Writing Days (allocate a few days for writing and do nothing else, not even reading)
 1. [[Startup Tools]](or tools4startups) - Things that help startups to develop their business
-1. Tagline Generator - Given a product description, generate a tagline (a blend of auto summarization and other magic)
-1. Chapter Level Mind Maps - the Best way to remember and review a book later. 
-1. Book level Mind Maps (a follow-on idea from the previous one)
-1. 1.bookidea - A startup story
+1. [[Tagline Generator]] - Given a product description, generate a tagline (a blend of auto summarization and other magic)
+1. [[Chapter Level Mind Maps]] - the Best way to remember and review a book later. 
+1. [[Book level Mind Maps]] (a follow-on idea from the previous one)
 1. Index cards app (must be already there) - simulates index cards on a phone/tablet/laptop
 1. Ad Trainer (a tool to test different searches and find out what ads show up). Test for ads on Google/Facebook. Use the results as training data and create an ad planner
 1. Website Analyzer (next iteration of what Hubspot's Website Grader does) - produces a report given a website
@@ -101,5 +98,8 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. [[Build Learning Hubs]]
 1. [[Workforce training and mentorship programs for Students]]
 
+## Non product ideas
 
-
+1. Writing Days (allocate a few days for writing and do nothing else, even reading)
+not even reading)
+1. bookidea - [[A startup story]]
