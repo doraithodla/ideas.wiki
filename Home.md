@@ -1,30 +1,28 @@
 Welcome to the ideas wiki!
 Utterly random and may not make sense at this point. Also, these ideas are not in any specific order. I am digging up stuff that I wrote up while reading/listening to articles, books and having conversations. Some of them may be old or even antiquated. I just want to list them here and regurgitate a bit. 
 
-1. #idea cdc - conference data collector, conference analyzer, conference kb, conference chatbot
-1. Which Shakespeare character? Finds discussions about Shakespeare characters and identifies the most loved/hated/talked about ones (an ML project that includes sentiment analysis, text processing)
-1. A Tour of India - an immersive AR experience using free photos (Flickr?) and Wikipedia articles (on the places). An example would be Taj Mahal. 
-1. A more generic version of ToursOfIndia can be Tours of X. 
-1. The above two ideas were influenced by another idea called Tours of Galaxies for a game I was thinking about due to my fascination with SciFi. 
-1. Creating a relationship map of characters in a Novel/Story (need a digital version of the book)
-1. Creating a relationship map of characters in a sequence of a SciFi author's series (Larry Niven, Asimov, Arthur C Clarke etc.
-1. Topics developers discuss in various cities (in India, in the USA, in Europe) using Twitter Trends code as a base - http://bit.ly/2Njk5yC
-1. Move from low levels of information to higher levels (for example from Tweets to trends) 1.TwitterAnalyzer 1.TweetTrends
-1. Slideshare search 
-1. Entrepreneur Book Club (1.ebc) may also be Startup Book Club (1.sbc)
-1. Tech Book Club 
-1. Can you make it better (have had the domain name for a while. This may become one of my side projects)
+1. [[conference data Tracker]] collector, conference analyzer, conference kb, conference chatbot
+1. [[A Tour of India]] - an immersive AR experience using free photos (Flickr?) and Wikipedia articles (on the places). An example would be Taj Mahal. 
+1. A more generic version of ToursOfIndia can be [[Tours of X]]. 
+1. The above two ideas were influenced by another idea called [[Tours of Galaxies]] for a game I was thinking about due to my fascination with SciFi. 
+1. Creating [[a relationship map]] of Characters and Relationships in a Novel/Story (need a digital version of the book)
+1. Creating [[a relationship map]] of characters in a sequence of a SciFi author's series (Larry Niven, Asimov, Arthur C Clarke etc.
+1. [[Topics developers discuss]] in various cities (in India, in the USA, in Europe) using Twitter Trends code as a base - http://bit.ly/2Njk5yC
+1. Move from low levels of information to higher levels (for example from Tweets to trends) 1.[[TwitterAnalyzer]]
+1. [[Slideshare search]]
+1. [[Entrepreneur Book Club]] - Books most talked about by startups and entrepreneurs. Source of data can be reddit, hackernews, startup mags, discussion boards.
+1. [[Tech Book Club]] - a book club of software developers
+1. [[Can you make it better]] (have had the domain name for a while. This may become one of my side projects)
 1. Book Research App
 1. A Slide deck for (writing) a book (a lot of self-brainstorming can happen with something written that can be moved around)
 1. Construct profile for both people we know and don't
 1. User profile analytics (common usage patterns among all users, clustering users based on attributes)
 1. Spot micro-opportunities (a micro opportunity is a way to find a problem, when solved can result in a service or product revenue)
 
-1. 1.100products - an initiative to build 100 useful nano/micro/mini products. Inspired by 1.100daysofcode but different
-1. Target Market Info Finder - Find your target market. A user describes the market in a para or two, and we use that as a basis for the search. 
-1. Morning Pages (Not sure where I got this idea from. Certainly something I read)
+1. [[100products]] - an initiative to build 100 useful nano/micro/mini products. Inspired by 1.100daysofcode but different
+1. [[Target Market Info Finder]] - Find your target market. A user describes the market in a para or two, and we use that as a basis for the search. 
 1. Writing Days (allocate a few days for writing and do nothing else, not even reading)
-1. Startup Tools (or tools4startups) - Things that help startups to develop their business
+1. [[Startup Tools]](or tools4startups) - Things that help startups to develop their business
 1. Tagline Generator - Given a product description, generate a tagline (a blend of auto summarization and other magic)
 1. Chapter Level Mind Maps - the Best way to remember and review a book later. 
 1. Book level Mind Maps (a follow-on idea from the previous one)
