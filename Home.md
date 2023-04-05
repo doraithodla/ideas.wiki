@@ -18,19 +18,19 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. Construct profile for both people we know and don't
 1. User profile analytics (common usage patterns among all users, clustering users based on attributes)
 1. Spot micro-opportunities (a micro opportunity is a way to find a problem, when solved can result in a service or product revenue)
-1. [[100products]] - an initiative to build 100 useful nano/micro/mini products. Inspired by 1.100daysofcode but different
+1. [[100products]] - an initiative to build 100 useful nano/micro/mini products. Inspired by 100daysofcode but different
 1. [[Target Market Info Finder]] - Find your target market. A user describes the market in a para or two, and we use that as a basis for the search. 
 1. [[Startup Tools]](or tools4startups) - Things that help startups to develop their business
-1. [[Tagline Generator]] - Given a product description, generate a tagline (a blend of auto summarization and other magic)
-1. [[Chapter Level Mind Maps]] - the Best way to remember and review a book later. 
-1. [[Book level Mind Maps]] (a follow-on idea from the previous one)
-1. [[Index cards app]](must be already there) - simulates index cards on a phone/tablet/laptop
+1. [[Tagline Generator]] - Given a product description, generate a tagline (a blend of auto summarization and other magic) edit: This has now become easy with ChatGPT
+1. [[Chapter Level Mind Maps]] - the Best way to remember and review a book later. (auto-generated)
+1. [[Book level Mind Maps]] (a follow-on idea from the previous one) (interrelating concepts and associations)
+1. [[Index cards app]](must be already there) - simulates index cards on a phone/tablet/laptop. More like Flash Cards for remembering. A mix of ChatGPT and Dalle.
 1. [[Ad Trainer]] (a tool to test different searches and find out what ads show up). Test for ads on Google/Facebook. Use the results as training data and create an ad planner
 1. [[Website Analyzer]] (next iteration of what Hubspot's Website Grader does) - produces a report given a website
 1. [[Feature impact analyzer]] What features of your product increase usage? Why? 
 1. [[Product Road Map Generator]] - The product usage analyzer may lead to product road maps.
 1. [[learning style analyzer]] (a product that helps you find your learning style)
-1. [[Crop Map Creator]] (what crops are grown where? Must have lots of open data)
+1. [[Crop Map Creator]] (what crops are grown where? Must have lots of open data). For example, I want to know whtere groundnuts are grown or ruby read grapefruit.
 1. [[Timeline clustering of news]] by topics by analyzing headlines (a datascience project)
 1. [[Rain maps (temporal)]]
 1. [[OrgTracker]] - #infoassitants
@@ -70,7 +70,7 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. Data Lab - a tool to explore data
 1. Listening Test  - Listening comprehension tool 
 1. Virtual Bill Boards - They are the modern advertisements, right?
-1. Intent Extractor - Maybe part of the conversation analyzer
+1. Intent Extractor - Maybe part of the conversation analyzer (now superfluous with LLMs and generative AI)
 1. Company activity log - generated from the email conversations but a very high-level summary that management can look at 
 1. TFYB - Tools for your business (more like a tagline but can also pick some generic tools and customize for a specific business need)
 1. News Analzyer - analyzing newspaper articles (can be filtered using topics or industry)
@@ -84,7 +84,6 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. Personalized emojis (so when I put LOL it is not some general LOL emoji but me) - Take pictures with various emotions.Turn them into line sketches. Use them as personalized emojis.
 1. Microventures - an idea to invest in small useful ventures
 1. MicroVentures is an effort to start small and build value. We do this by converting ideas to prototypes, validating them early and bootstrapping small products/companies. 
-1. Micro-product workshops - Problem Based Learning. Our emphasis would be to build nano-products, micro-products, and mini-products as part of the effort to learn. Working on specific problems help people apply their learning. 
 1. Microproducts - Build really small yet useful micro-products from a list of ideas, test them in the market and generate micro-revenue streams. Thinking of revenues upfront help us focus on products that are useful and have perceived value. 
 1. Utility and Companion Bots - These are hardware products typically simple robots for simple tasks. For example, we plan to build companion bots for children. 
 1. Smile a bit - A mobile app that finds the best angle for your selfie.A user takes a video. System analyses it frame by frame in real time.‎Gives clear instructions - tilt your head to the right, lift your chin up, smile a bit more etc. Presents a list of the best pictures for you to select and add to your collection
@@ -98,11 +97,9 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. [Automatic Trivia Extraction from Wikipedia | http://bit.ly/2oAgeBQ]
 1. [[MetaBot - A Chatbot to answer questions about Chatbots]]
 1. [[QuizBot - A bot to conduct quizzes]]
-1. An [[TestBot]] plugin to Wordpress (needed for the website)
-1. An [[TestBot]] plugin to netbeans
-1. An [[TestBot]] plugin to Eclipse
-1. An [[TestBot]] plugin to popular Python IDEs (we need to pick some)
-1. An [[TestBot]] plugin to Visual Studio (starting with Visual Python)
+1. A [[TestBot]] plugin to Wordpress (needed for the website)
+1. A [[TestBot]] plugin to popular Python IDEs (we need to pick some)
+1. A [[TestBot]] plugin to Visual Studio (starting with Visual Python)
 1. A Google Form to [[TestBot]] converter (Google form does not have a method of scoring. [[TestBot]] will add that capability). Google form also does not capture time for each question (or have a timeout mechanism). 
 1. Probably, a better approach is to create a Google Form like editor for creating tes. So we need to separate interview creation from interview deployment. 
 1. [[A Chat KB Analyzer]]
@@ -111,7 +108,7 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. [[Workforce training and mentorship programs for Students]]
 
 ## Non product ideas
-
+1. Micro-product workshops - Problem Based Learning. Our emphasis would be to build nano-products, micro-products, and mini-products as part of the effort to learn. Working on specific problems help people apply their learning. 
 1. Writing Days (allocate a few days for writing and do nothing else, even reading)
 not even reading)
 1. bookidea - [[A startup story]]
